@@ -9,7 +9,9 @@ from parts.light_time import light_time
 from parts.voyager2 import voyager2
 
 
-def build_page(visitor):
+# args is a dictionary with what the visitor chose: {"birth_date": "2004-05-17"}
+# birth_date is None if they didn't choose one yet
+def build_page(args):
     today = date.today().isoformat()    # for example "2027-01-06"
     voyager1 = get_distances("voyager1.csv")
     voyager2_distances = get_distances("voyager2.csv")
@@ -26,6 +28,6 @@ def build_page(visitor):
 {light_time(km)}
 {by_plane(km)}
 {days_flying(today)}
-{birthday(voyager1, visitor)}
+{birthday(voyager1, args["birth_date"])}
 {voyager2(voyager2_distances[today])}
 """

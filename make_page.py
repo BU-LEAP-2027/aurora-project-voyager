@@ -1,9 +1,9 @@
 from page import build_page
 
-# What the visitor sent in the address. To try it, write for example {"birthday": "2004-05-17"}
-VISITOR = {}
+# Try a birthday here, for example "2004-05-17". Online, it comes from the address: ?birthday=2004-05-17
+ARGS = {"birth_date": None}
 
 with open("page.html", "w", encoding="utf-8") as file:
-    file.write(build_page(VISITOR))
+    file.write(build_page(ARGS))
 
 print("Now open page.html in your browser")
