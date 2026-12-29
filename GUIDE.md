@@ -24,7 +24,7 @@ One person clicks. Everyone else: read the cards in `README.md` together and cho
 
 ### 1. Make your team's repo
 
-Open your project's page on GitHub. Click **Use this template**, then **Create a new repository**.
+Open your project on GitHub: [space station](https://github.com/BU-LEAP-2027/aurora-project-iss), [Voyager](https://github.com/BU-LEAP-2027/aurora-project-voyager), [stars](https://github.com/BU-LEAP-2027/aurora-project-stars), [train](https://github.com/BU-LEAP-2027/aurora-project-train) or [your own idea](https://github.com/BU-LEAP-2027/aurora-project-own-idea). Click **Use this template**, then **Create a new repository**.
 
 ![Use this template menu with Create a new repository](guide/01-use-template.png)
 
@@ -75,9 +75,13 @@ Due to the nature of this being a Day 3 project, you may use review from your te
 
 ### 5. Make your Kanban board
 
-1. In your repo, click **Projects**, then **New project**. Choose **Board** and name it after your team.
+1. In your repo, click **Projects**, then **New project**. Choose **Board** on the left, name it after your team and click **Create project**.
 2. You get three columns: **Todo**, **In Progress** and **Done**.
-3. If your teammates can't change the board: open it, click the three dots at the top right, then **Settings**, then **Manage access** and invite them with the **Write** role.
+3. Your teammates can already use the board: they find it in the **Projects** tab of your repo. Can't see it? Accept the invitation to `BU-LEAP-2027` first.
+
+![Projects tab with the New project button](guide/09a-new-project.png)
+
+![Board under Start from scratch](guide/09b-choose-board.png)
 
 ![New board named aurora-team-test](guide/09-new-board.png)
 

@@ -30,10 +30,10 @@ Done with the must-do cards? Pick any of these in any order! For a new part, mak
 | Fly along its path | After the 3D path: move a dot along it when the visitor picks a date | The visitor's birthday moves the spacecraft |
 | Graph of the distance | Ask AI how to draw a line as an SVG picture | The line goes from 1977 to today and you can explain why it wiggles |
 | The planets it met | Voyager 1 flew past Jupiter and Saturn. Search NASA's website for the two dates and write them in a `planets.csv` | The page shows both planets with the date Voyager 1 flew past them |
-| The golden record | It carries greetings in 55 languages. Find some and note your source | The page shows a different one every time |
+| The golden record | Voyager carries a golden record: a disc with greetings in 55 languages. Find some and note your source | The page shows a different greeting every time |
 | Count up live | Ask AI for JavaScript. Two days in the csv give you the speed | The number grows while you watch |
 | Your message to Voyager | Work out when it would arrive if you sent it now | The visitor types a message and sees the arrival time |
 
-**The birthday form only works online,** because `page.html` on your laptop is a finished file. To try a birthday on your laptop, change `ARGS` in `make_page.py`. Online, it comes from the address: `?birthday=2004-05-17`.
+**The birthday form only works online,** because `page.html` on your laptop can't run your Python again. To try a birthday on your laptop, change `ARGS` in `make_page.py`. Online, it comes from the address: `?birthday=2004-05-17`.
 
 **Where the numbers come from:** NASA JPL Horizons, downloaded on 2026-12-22. They stop at the end of 2030, so a later date won't work.
